@@ -1,6 +1,6 @@
 
 
-      
+               
 const result = document.querySelector(".result") //classe do resultado
 const humanScore = document.querySelector("#human-score")  //id dos spans do placar humano
 const machineScore = document.querySelector("#machine-score") //id dos spans do placar máquina
