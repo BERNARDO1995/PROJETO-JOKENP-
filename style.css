@@ -1,0 +1,103 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: url("./12280043_1920_1080_30fps.mp4") no-repeat center center fixed;
+    background-size: cover;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+   height: 100vh;
+}
+
+h1 {
+    text-transform: uppercase;
+    color: rgb(248, 247, 245);
+    background: linear-gradient(to right, #ca05f2, #05eed3, #5af805);
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+
+}
+video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -1;
+}
+.container {
+    padding: 20px;
+    background: transparent linear-gradient(90deg, rgba(0, 0, 0, 0.822) 0%, rgba(0, 0, 0, 0.981) 100%) 0% 0% no-repeat padding-box;
+    box-shadow: 2px 2px 9px 2px rgba(39, 247, 212, 0.555);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}
+
+.container-buttons {
+    margin-top: 25px;
+    display: flex;
+    gap: 30px;
+    margin-bottom: 30px;
+
+}
+
+.result {
+    text-transform: uppercase;
+    font-weight: bolder;
+    font-size: 18px;
+;
+}
+
+
+button {
+    padding: 5px;
+    font-size: 40px;
+    cursor: pointer;
+    border: none;
+    border-radius: 10px;
+    transition: all opacity 0.5s ease-in-out;
+}
+
+button:hover {
+
+    opacity: 0.7;
+}
+
+#stone {
+    background-color: #ca05f2;
+}
+
+#paper {
+    background-color: #05eed3;
+}
+
+#scissors {
+    background-color: #5af805;
+}
+
+p {
+    font-weight: 600;
+    text-transform: uppercase;
+    margin-bottom: 10px;
+    font-size: 16px;
+    color: #e29ef0;
+}
+
+.paragraphs-one span {
+    color: #168f0f;
+}
+
+.paragraphs-two span {
+    color: rgb(247, 45, 45);
+
+}
